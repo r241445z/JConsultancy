@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@200..1000&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="content.css">
+    <link rel="stylesheet" href="modal.css">
+    <link rel="stylesheet" href="gallery.css">
+ 
+
+    <title>Juphimo Consultancy</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="nav-container">
+        <nav class="navbar">
+            <h1 id="navbar-logo">JC</h1>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-links">Home</a></li>
+                <li><a href="#services" class="nav-links">Services</a></li>
+                <li><a href="#about" class="nav-links">About Us</a></li>
+                <li><a href="#contact" class="nav-links">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+   <!-- Hero Image Section (full, no text) -->
+<div id="hero" class="hero-image-container">
+    <img src="images/bholato.jpeg" alt="staff" class="hero-image">
+</div>
+
+
+  
+
+    <!-- MODAL - Added just before closing body -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-header">
+                <h2>Create Your Account</h2>
+                <p>Get started with us today! Fill in your details below.</p>
+            </div>
+            <div class="modal-body">
+                <form id="signupForm">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name">
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Create a password">
+                        <span class="error-message" id="passwordError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password">
+                        <span class="error-message" id="confirmPasswordError"></span>
+                    </div>
+                    <button type="submit" class="submit-btn">SIGN UP</button>
+                </form>
+                <p class="login-link">Already have an account? <a href="#">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+
+<!-- image Gallery -->
+<div id="services" class="services-section">
+  <div class="services-heading">
+    <h1>Are you looking for someone reliable and with experience to get all your work done ? Juphimo Consultancy has all the workers you need!!! services on offer below.</h1>
+  </div>
+
+  <div class="services">
+    <!-- cell 1 -->
+    <div class="services-cell">
+      <img src="images/caregiver (1).jpg" alt="care giving" class="services-cell_img">
+      <div class="services-cell_text">Care givers</div>
+    </div>
+    <!-- cell 2 -->
+    <div class="services-cell">
+      <img src="images/cleaners.jpg" alt="cleaning" class="services-cell_img">
+      <div class="services-cell_text">cleaners </div>
+    </div>
+    <!-- cell 3 -->
+    <div class="services-cell">
+      <img src="images/dog.jpg" alt="Transmission Services" class="services-cell_img">
+      <div class="services-cell_text">dog groomers</div>
+    </div>
+    <!-- cell 4 -->
+    <div class="services-cell">
+      <img src="images/waitress.jpg" alt="Brake Services" class="services-cell_img">
+      <div class="services-cell_text">Waiters & waitresses</div>
+    </div>
+    <!-- cell 5 -->
+    <div class="services-cell">
+      <img src="images/chef.jpg" alt="Electrical and Electronics" class="services-cell_img">
+      <div class="services-cell_text">Chefs</div>
+    </div>
+    <!-- cell 6 -->
+    <div class="services-cell">
+      <img src="images/childnanny.jpg" alt="child minders" class="services-cell_img">
+      <div class="services-cell_text">child minders</div>
+    </div>
+    <!-- cell 7 -->
+    <div class="services-cell">
+      <img src="images/shopassistant.jpg" alt="shop assistant" class="services-cell_img">
+      <div class="services-cell_text">Shop Assistant</div>
+    </div>
+  </div>
+</div>
+ 
+        
+  
+
+<!-- ===== ABOUT US SECTION ===== -->
+<section id="about" class="about-section">
+  <div class="about-container">
+    <h2 class="about-title">About Us</h2>
+    <div class="about-content">
+      <p class="about-description">
+        <strong>Juphimo Consultancy</strong> connects employers with the most experienced and reliable workers in the market. 
+        Whether you need temporary or permanent staff, we help you find the right fit. We also provide professional training 
+        to workers, ensuring they meet the highest standards. Our mission is to simplify the hiring process and provide top-quality talent to businesses and households alike.
+      </p>
+       
+   
+
+    </div>
+  </div>
+</section>
+
+<div class="video-container">
+  <video controls preload="metadata" poster="images/video-poster.jpg">
+    <source src="videos/video.mp4" type="video/mp4">
+    <source src="videos/video.webm" type="video/webm">
+    <p>Your browser doesn't support HTML5 video. <a href="videos/video.mp4">Download it</a> instead.</p>
+  </video>
+</div>
+
+
+
+
+ <div class="services__container" >
+            <!--Basic Plan-->
+            <div class="services__card">
+                <div class ="card-content">
+                    <h3>Blue-collar-jobs</h3>
+                    <div class="card-price">
+                    <p id ="small-desc"> Skip the lengthy hiring process and get reliable, pre-screened blue-collar talent delivered to your worksite faster, saving you time and money while ensuring the job gets done right..</p>
+                    </div>
+
+            <div class="card-features">
+                <p>Features:</p>
+                <ul>
+                    <li>Electricians</li>
+                    <li>Plumbers</li>
+                    <li>Welders </li>
+                     <li>Truck Drivers</li>
+                    <li>Carpenters</li>
+                    <li>Industrial Machinery Mechanics</li>
+                    <li>Power Line Installers</li>
+                    <li>Quantity Surveyors</li>
+                    <li>Mechanical engineers</li>
+                    <li>solar technician</li>
+                    <li>Builders</li>
+                    <li>ETC</li>
+                </ul>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="services__card">
+            <div class ="card-content">
+                <h3>Domestic-workers</h3>
+                <div class="card-price">
+                
+                <p id ="small-desc"> Skip the lengthy hiring process and get reliable, pre-screened domestic work talent delivered to your worksite faster, saving you time and money while ensuring the job gets done right.. </p>
+                </div>
+
+                <div class="card-features">
+                    <p>Features:</p>
+                    <ul>
+                        <li>Housekeepers  </li>
+                        <li>House helpers</li>
+                        <li>Caretakers</li>
+                        <li>Nanny/ Child minders </li>
+                        <li> Elderly Care givers</li>
+                        <li>Private Chefs</li>
+                        <li>Kitchen Assistants</li>
+                        <li>Personal Assistants</li>
+                        <li>Gardener /Yard Workers</li>
+                        <li>Chauffeur /Drivers</li>
+                        <li>after school care services </li>
+                        <li>ETC</li>
+                    </ul>
+                </div>
+           </div>
+        </div>
+
+            <div class="services__card">
+                <div class ="card-content">
+                    <h3>White-collar-jobs</h3>
+                    
+                    <p id ="small-desc">Skip the lengthy hiring process and get reliable, pre-screened white-collar talent delivered to your worksite faster, saving you time and money while ensuring the job gets done right.</p>
+                    </div>
+
+            <div class="card-features">
+            <p>Features:</p>
+                <ul>
+                    <li>Accountants</li>
+                    <li>Architects</li>
+                    <li>Attoneys</li>
+                    <li>Economists</li>
+                    <li>Doctors</li>
+                    <li>Social workers</li>
+                    <li>Teachers</li>
+                    <li>Database Administrators</li>
+                    <li>Software Developers</li>
+                    <li>Financial Managers</li>
+                    <li>Civil engineerings</li>
+                    <li>ETC</li>
+                </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+
+    <!-- ===== CORRECTED CONTACT US SECTION ===== -->
+    <div id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Contact Us</h2>
+            <p>Follow us on Facebook and instagram for updates and offers, or chat with us directly on WhatsApp!</p>
+            <div class="social-icons">
+                <!-- SINGLE FACEBOOK ICON (your correct profile URL) -->
+                <a href="https://www.facebook.com/share/1Fxa8Wrini/" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   aria-label="Facebook">
+                    <i class="fa-brands fa-facebook"></i>  <!-- Font Awesome 6 brand icon -->
+                </a>
+                <!-- You can add more social icons here (Instagram, Twitter, etc.) -->
+            <a href="https://www.instagram.com/housemaids_hub_zimbabwe"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+             <a href="https://wa.me/263782326442?text=Hello%20Jumphino%20Consultancy!%20I%20need%20assistance%20with%20getting%20employees." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       title="Chat with us on WhatsApp"
+       aria-label="WhatsApp chat">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+        
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ===== CORRECTED FLOATING WHATSAPP BUTTON ===== -->
+    <a href="https://wa.me/263782326442?text=Hello%20Juphimo%20Consultancy!%20I%20need%20assistance%20with%20getting%20employees." 
+       class="whatsapp-float"
+       target="_blank" 
+       rel="noopener noreferrer"
+       title="Chat with us on WhatsApp"
+       aria-label="WhatsApp chat">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== YOUR EXISTING SCRIPTS ===== -->
+    <script src="app.js"></script>
+
+<!-- ===== LOCATION SECTION WITH GOOGLE MAPS ===== -->
+<div class="location-section">
+    <div class="location-container">
+        <div class="location-header">
+            <h2>Visit Our Offices</h2>
+            <p class="location-address">
+                <i class="fa-solid fa-location-dot"></i> 
+                6A Piers Road, Borrowdale, Harare, Zimbabwe
+            </p>
+            <p class="location-hours">
+                <i class="fa-solid fa-clock"></i>
+                Monday – Friday: 8:00 AM – 5:00 PM | Saturday: 8:00 AM – 1:00 PM
+            </p>
+        </div>
+        
+    <div class="map-container">
+    <!-- Google Maps embed for 6A Piers Road, Borrowdale, Harare, Zimbabwe -->
+    <iframe 
+        src="https://www.google.com/maps?q=6A+Piers+Road,+Borrowdale,+Harare,+Zimbabwe&output=embed"
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"
+        title="J Consultancy location at 6A Piers Road, Borrowdale, Harare"
+        aria-label="Google Map showing J Consultancy workshop location">
+    </iframe>
+</div>
+        
+<div class="location-footer">
+    <a href="https://www.google.com/maps/dir/?api=1&destination=6A+Piers+Road,+Borrowdale,+Harare,+Zimbabwe" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="directions-btn">
+        <i class="fa-solid fa-map-pin"></i>
+        Get Directions
+    </a>
+    <a href="tel:+263782326442" class="call-btn">
+        <i class="fa-solid fa-phone"></i>
+        Call Us
+    </a>
+</div>
+<!-- ===== FOOTER SECTION ===== -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Row 1: Main footer content (columns) -->
+        <div class="footer-row">
+            <!-- Column 1: Brand & About -->
+            <div class="footer-col">
+                <h3 class="footer-title">Juphimo Consultancy</h3>
+                <p class="footer-about">
+                    your best place to find reliable workers all in one platform!!!
+                </p>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>6A Piers Road, Borrowdale, Harare, Zimbabwe</span>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+263 782 326 442</span>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>info@juphimo.co.zw</span>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Services</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Contact Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Sign Up</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Our Services -->
+            <div class="footer-col">
+                <h3 class="footer-title">Our Services readily available</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> child minders</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> care givers</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> waiters and waitresses</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Gardeners</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Chefs or cooks</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> Shop assistant</a></li>
+                    <li><a href="#"><i class="fa-solid fa-chevron-right"></i> dog sitters</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Opening Hours & Social -->
+            <div class="footer-col">
+                <h3 class="footer-title">Opening Hours</h3>
+                <div class="footer-hours">
+                    <p><i class="fa-regular fa-calendar"></i> Mon – Fri: 8:00 AM – 5:00 PM</p>
+                    <p><i class="fa-regular fa-calendar"></i> Sat: 8:00 AM – 1:00 PM</p>
+                    <p><i class="fa-regular fa-calendar"></i> Sun: Closed</p>
+                </div>
+                <div class="footer-social">
+                    <h3 class="footer-title">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://facebook.com/profile.php?id=61575615114430" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/263773147820?text=Hello%20Mila%20Landrover!%20I%20need%20assistance%20with%20my%20vehicle." 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <!-- Add more social icons here if needed -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2: Copyright / Bottom bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Juphimo Consultancy. All rights reserved. | Designed with <i class="fa-solid fa-heart" style="color: var(--green);"></i> by Rtech</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
